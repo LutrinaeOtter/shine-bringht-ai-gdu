@@ -1,4 +1,4 @@
-# GDU Shine Bright AI (Static build)
+
 
 
 Website tĩnh được chuẩn bị để upload lên GitHub Pages hoặc Netlify.
